@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  fake-sd:
+    build: .
+    ports:
+      - "7860:7860"
+    restart: unless-stopped
+    container_name: fake-stable-diffusion
